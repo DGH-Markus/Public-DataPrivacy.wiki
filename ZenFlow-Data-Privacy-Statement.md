@@ -10,7 +10,7 @@ No analytics services, advertising frameworks, or third-party tracking tools are
 If you contact the developer via email, your message and email address will only be used to respond to your inquiry.
 
 Developer contact:
-Dev / Coredump of the Soul
-CoreDumpStudio@proton.me
+Dev / Coredump
+privacy@coredump.co.at
 
-Last updated: 03/2026
+Last updated: 06/2026
